@@ -1,0 +1,55 @@
+# Python and build output
+__pycache__/
+*.pyc
+*.pyo
+.venv*/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.spec
+*.log
+/*.exe
+/*.zip
+*.whl
+/wheelhouse/*
+!/wheelhouse/README.md
+
+# Local settings, credentials, indexes and portable data
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+[Mm][Ff]ind[Dd]ata/
+portable.flag
+.find-install.json
+settings.json
+schedules.json
+language.txt
+*.sqlite*
+*.npy
+*.npz
+
+# Local document collections, screenshots and design mockups
+/*-按章节/
+/*.txt
+!/requirements*.txt
+!/LICENSE.txt
+!/NOTICE.txt
+/*.png
+/front/*
+!/front/Find-Peek-Small.ico
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*:Zone.Identifier

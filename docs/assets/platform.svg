@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="26" viewBox="0 0 378 26" role="img" aria-label="Windows 10 / 11 x64 · v1.0.5 · Python 3.10–3.15">
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <rect width="150" height="26" rx="6" fill="#075acb"/>
+    <path fill="white" d="M12 7h6v6h-6zm7 0h6v6h-6zm-7 7h6v6h-6zm7 0h6v6h-6z"/>
+    <text x="88" y="17.4" fill="white">Windows 10 / 11 x64</text>
+    <rect x="157" width="77" height="26" rx="6" fill="#dceeff"/>
+    <circle cx="172" cy="13" r="3.5" fill="#075acb"/>
+    <text x="202" y="17.4" fill="#123c76">v1.0.5</text>
+    <rect x="241" width="137" height="26" rx="6" fill="#25374e"/>
+    <text x="309.5" y="17.4" fill="white">Python 3.10–3.15</text>
+  </g>
+</svg>
