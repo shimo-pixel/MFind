@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="296" viewBox="0 0 360 296" role="img" aria-labelledby="title">
-  <title id="title">向量检索示例。用“怎样拍出丝绸般的水面？”查找《海边长曝光》中的相关段落。</title>
+  <title id="title">向量检索示例。用“怎样把浪花拍成雾？”查找《海边长曝光》中的相关段落。</title>
   <defs>
     <linearGradient id="sky" x2=".25" y2="1">
       <stop stop-color="#f4faff"/><stop offset=".52" stop-color="#d7edff"/><stop offset="1" stop-color="#579edb"/>
@@ -12,7 +12,7 @@
       <circle cx="31" cy="27" r="6"/><path d="m35 31 5 5" stroke-linecap="round"/>
     </g>
     <text x="49" y="33" font-size="14" font-weight="600" fill="#1258b2">向量检索示例</text>
-    <text x="23" y="69" font-size="24" font-weight="700" fill="#102f57">怎样拍出丝绸般的水面？</text>
+    <text x="23" y="69" font-size="24" font-weight="700" fill="#102f57">怎样把浪花拍成雾？</text>
     <circle cx="244" cy="106" r="20" fill="#fffaf0"/>
     <path fill="#9cc7e7" d="M0 92 43 93 98 110 123 105 184 118H0ZM260 118 286 107 309 108 360 92V118Z"/>
     <path fill="#548bbe" d="M0 102 40 110 92 118H0ZM286 118 322 107 349 103 360 99V118Z"/>

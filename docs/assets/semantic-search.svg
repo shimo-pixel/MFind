@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="title desc">
   <title id="title">MFind 向量检索示例</title>
-  <desc id="desc">输入“怎样拍出丝绸般的水面？”，从《海边长曝光》中寻找关于减光镜与曝光时间的段落。</desc>
+  <desc id="desc">输入“怎样把浪花拍成雾？”，从《海边长曝光》中寻找关于减光镜与曝光时间的段落。</desc>
   <defs>
     <linearGradient id="sky" x2=".85" y2="1">
       <stop stop-color="#f5faff"/>
@@ -47,7 +47,7 @@
         <path d="m13 13 6 6" stroke-linecap="round"/>
       </g>
       <text x="30" y="15" font-weight="600" font-size="16" fill="#1258b2">向量检索示例</text>
-      <text y="72" font-size="31" font-weight="700" fill="#102f57">怎样拍出丝绸般的水面？</text>
+      <text y="72" font-size="31" font-weight="700" fill="#102f57">怎样把浪花拍成雾？</text>
     </g>
     <path d="M424 110h54m-9-8 9 8-9 8" stroke="#4b88c6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 
