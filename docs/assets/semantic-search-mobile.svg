@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="296" viewBox="0 0 360 296" role="img" aria-labelledby="title">
+  <title id="title">向量检索示例。用“怎样拍出丝绸般的水面？”查找《海边长曝光》中的相关段落。</title>
+  <defs>
+    <linearGradient id="sky" x2=".25" y2="1">
+      <stop stop-color="#f4faff"/><stop offset=".52" stop-color="#d7edff"/><stop offset="1" stop-color="#579edb"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="360" height="296" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect width="360" height="296" fill="url(#sky)"/>
+    <g fill="none" stroke="#195caf" stroke-width="1.8">
+      <circle cx="31" cy="27" r="6"/><path d="m35 31 5 5" stroke-linecap="round"/>
+    </g>
+    <text x="49" y="33" font-size="14" font-weight="600" fill="#1258b2">向量检索示例</text>
+    <text x="23" y="69" font-size="24" font-weight="700" fill="#102f57">怎样拍出丝绸般的水面？</text>
+    <circle cx="244" cy="106" r="20" fill="#fffaf0"/>
+    <path fill="#9cc7e7" d="M0 92 43 93 98 110 123 105 184 118H0ZM260 118 286 107 309 108 360 92V118Z"/>
+    <path fill="#548bbe" d="M0 102 40 110 92 118H0ZM286 118 322 107 349 103 360 99V118Z"/>
+    <path d="M0 118h360v99H0Z" fill="#8dc9f2"/>
+    <path d="M197 118h96l-43 3 42 2-95 1 39-3Z" fill="#fffbeb"/>
+    <path d="M0 127Q61 121 128 126T262 128M131 283Q211 260 360 279M280 288l80-12" fill="none" stroke="white" opacity=".57"/>
+    <path d="M0 244 18 251 52 260 93 288 145 296H0ZM360 247 330 266 311 267 277 288 254 296H360Z" fill="#346b9f"/>
+    <path d="M0 270 35 274 85 296H0ZM360 269 330 282 311 285 281 296H360Z" fill="#193e71"/>
+    <rect x="19" y="138" width="322" height="137" rx="12" fill="#144576" opacity=".12"/>
+    <rect x="18" y="132" width="324" height="137" rx="12" fill="white"/>
+    <path d="M36 148h10l5 5v13H36ZM46 148v5h5m-11 4h7m-7 4h4" stroke="#2671d0" stroke-width="1.4" fill="#e8f2ff" stroke-linejoin="round"/>
+    <text x="61" y="164" font-size="16" fill="#123051" font-weight="600">海边长曝光.md</text>
+    <rect x="32" y="178" width="245" height="22" rx="3" fill="#def0ff"/>
+    <g fill="#263d56" font-size="16">
+      <text x="36" y="195">想让海浪在岩石间变成一层白雾。</text>
+      <text x="36" y="221">试试固定相机、锁定光圈和感光度，</text>
+      <text x="36" y="247">再用减光镜延长曝光时间。</text>
+    </g>
+  </g>
+</svg>
